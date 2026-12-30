@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080d18"/><stop offset="1" stop-color="#15273b"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#172b3e"/><stop offset="1" stop-color="#0b1726"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".45" fill="#d8e7f7">
+    <circle cx="96" cy="94" r="2"/><circle cx="401" cy="63" r="1.5"/><circle cx="755" cy="129" r="1.4"/>
+    <circle cx="1081" cy="81" r="2"/><circle cx="933" cy="236" r="1.5"/><circle cx="315" cy="235" r="1.5"/>
+  </g>
+  <path d="M0 522C220 403 490 360 725 394c180 26 342 83 475 151v85H0z" fill="url(#earth)"/>
+  <path d="M0 522C220 403 490 360 725 394c180 26 342 83 475 151" stroke="#6ca6e8" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M550 390c160-82 372-83 552 0" stroke="#9cc9f0" stroke-opacity=".26" stroke-dasharray="4 9"/>
+  <g transform="translate(1002 390) rotate(18)" fill="#8ca7c1">
+    <rect x="-16" y="-11" width="32" height="22" rx="2"/>
+    <path d="M-57-17h31v34h-31zm83 0h31v34H26z" fill="#54799a"/>
+  </g>
+  <text x="86" y="185" fill="#a7b2c2" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">SPACE TECHNOLOGY</text>
+  <text x="80" y="270" fill="#f5f7fa" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="5">ORVEX</text>
+  <text x="84" y="340" fill="#f5f7fa" font-family="Arial,sans-serif" font-size="36">Making space safer.</text>
+  <text x="84" y="387" fill="#f5f7fa" font-family="Arial,sans-serif" font-size="36">One orbit at a time.</text>
+</svg>

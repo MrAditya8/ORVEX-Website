@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1120" fill="none">
+  <defs>
+    <radialGradient id="space" cx="70%" cy="54%" r="90%">
+      <stop stop-color="#17263b"/>
+      <stop offset=".5" stop-color="#0b1423"/>
+      <stop offset="1" stop-color="#080d18"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="52%" cy="20%" r="84%">
+      <stop stop-color="#162d43"/>
+      <stop offset=".56" stop-color="#0e2033"/>
+      <stop offset="1" stop-color="#081321"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="520" y1="520" x2="1500" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8dbded" stop-opacity=".04"/>
+      <stop offset=".48" stop-color="#8dbded" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#4d7da9" stop-opacity=".16"/>
+    </linearGradient>
+    <radialGradient id="haze" cx="55%" cy="45%" r="55%">
+      <stop stop-color="#6ca6e8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#6ca6e8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <clipPath id="earthClip">
+      <circle cx="1200" cy="1110" r="720"/>
+    </clipPath>
+  </defs>
+  <rect width="1800" height="1120" fill="url(#space)"/>
+  <ellipse cx="1290" cy="440" rx="650" ry="440" fill="url(#haze)"/>
+  <g fill="#dceaff">
+    <circle cx="128" cy="162" r="1.2" opacity=".5"/><circle cx="256" cy="415" r="1" opacity=".32"/>
+    <circle cx="381" cy="102" r="1.4" opacity=".55"/><circle cx="518" cy="268" r="1" opacity=".38"/>
+    <circle cx="647" cy="155" r="1.1" opacity=".44"/><circle cx="757" cy="351" r="1.5" opacity=".4"/>
+    <circle cx="902" cy="126" r="1" opacity=".48"/><circle cx="1034" cy="218" r="1.1" opacity=".32"/>
+    <circle cx="1510" cy="154" r="1.4" opacity=".5"/><circle cx="1650" cy="352" r="1" opacity=".48"/>
+    <circle cx="1736" cy="127" r="1.2" opacity=".36"/><circle cx="1435" cy="286" r="1" opacity=".35"/>
+    <circle cx="112" cy="616" r="1.1" opacity=".35"/><circle cx="402" cy="552" r="1" opacity=".28"/>
+    <circle cx="1630" cy="585" r="1.4" opacity=".52"/><circle cx="1525" cy="474" r=".9" opacity=".4"/>
+    <circle cx="870" cy="485" r=".9" opacity=".3"/><circle cx="166" cy="304" r=".8" opacity=".3"/>
+  </g>
+  <path d="M85 763C422 490 877 403 1357 480c160 26 286 76 393 140" stroke="#8dbded" stroke-opacity=".2" stroke-width="1"/>
+  <path d="M22 884C420 599 830 544 1260 603c189 26 351 80 493 161" stroke="#8dbded" stroke-opacity=".12" stroke-width="1"/>
+  <circle cx="1200" cy="1110" r="720" fill="url(#earth)"/>
+  <g clip-path="url(#earthClip)" opacity=".6">
+    <path d="M471 776c142-43 219-31 330-79 95-41 154 22 238 2 81-20 141-76 222-35 71 36 121 19 195-1l186 193-45 510-1149 20-79-380 102-230Z" fill="#142b3e"/>
+    <path d="M596 814c88-33 139-13 205-51 46-27 92-21 129-42 47-27 68 13 115 24 38 9 61-13 93-4 36 10 56 45 111 39 51-6 80-39 120-26 40 13 50 45 93 42" stroke="#52708a" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M699 973c110-56 162-33 237-68 45-21 68-15 111-37 29-15 74-3 103 8 30 11 55 17 91 8 45-11 68 10 102 25" stroke="#67839a" stroke-opacity=".2" stroke-width="1.5"/>
+    <path d="M527 1117c209-80 314-40 463-111 149-72 244-13 363-53 76-26 145 6 217 49" stroke="#67839a" stroke-opacity=".16" stroke-width="1.5"/>
+  </g>
+  <circle cx="1200" cy="1110" r="720" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="1200" cy="1110" r="739" stroke="#6ca6e8" stroke-opacity=".12" stroke-width="12" filter="url(#soft)"/>
+  <path d="M469 721C688 553 943 467 1205 459c268-8 520 73 704 216" stroke="#9cc9f0" stroke-opacity=".19" stroke-width="1.2" stroke-dasharray="3 8"/>
+  <g transform="translate(1305 442) rotate(19)">
+    <rect x="-18" y="-12" width="36" height="24" rx="2" fill="#8ca7c1" fill-opacity=".75"/>
+    <path d="M-64-18h35v36h-35zM29-18h35v36H29z" fill="#4d7192" fill-opacity=".63" stroke="#9ec5e8" stroke-opacity=".5"/>
+    <path d="M-64-5h35m-35 10h35M29-5h35M29 5h35" stroke="#bfd8ed" stroke-opacity=".3"/>
+    <circle r="3.3" fill="#e0edf7" fill-opacity=".8"/>
+    <path d="M-6-12l-11-23m23 35 11 23" stroke="#9cb8d1" stroke-opacity=".65" stroke-width="1.4"/>
+  </g>
+</svg>
