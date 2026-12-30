@@ -135,9 +135,14 @@ async function handleContact(req, res) {
       })
     });
     if (!response.ok) {
-      console.error("Email provider rejected an ORVEX enquiry with status", response.status);
-      return sendJson(res, 502, { error: "We could not send your message just now. Please try again shortly." });
-    }
+  const details = await response.text().catch(() => "");
+  console.error(
+    "Email provider rejected an ORVEX enquiry with status",
+    response.status,
+    details
+  );
+  return sendJson(res, 502, { error: "We could not send your message just now. Please try again shortly." });
+}
     return sendJson(res, 200, { ok: true });
   } catch (error) {
     console.error("ORVEX enquiry delivery failed:", error.message);
